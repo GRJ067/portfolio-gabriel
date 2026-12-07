@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini-Portfólio | Projetos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <h1 id="logo">Gabriel<span>.dev</span></h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="projetos.html" class="ativo">Projetos</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="secao-conteudo">
+            <h2>Meus Trabalhos e Hobbies</h2>
+            <p>Confira alguns dos projetos desenvolvidos na faculdade e atividades que realizo no meu tempo livre:</p>
+
+            <!-- Card com classe adicional .destaque para demonstrar Cascata e Especificidade -->
+            <article class="card-projeto destaque">
+                <span class="badge-categoria">Destaque • Construção de Páginas Web I</span>
+                <h3>Portal de Notícias Semântico</h3>
+                <p>
+                    Refatoração completa de uma página legada substituindo blocos genéricos por tags semânticas do HTML5 (header, nav, main, section, article e footer) para melhorar SEO e acessibilidade.
+                </p>
+            </article>
+
+            <article class="card-projeto">
+                <span class="badge-categoria">Desenvolvimento Web</span>
+                <h3>Formulário Integrado via POST</h3>
+                <p>
+                    Página de contato estilizada com CSS externo e Box Model, configurada para envio de dados via método POST e redirecionamento automático.
+                </p>
+            </article>
+
+            <article class="card-projeto">
+                <span class="badge-categoria">Hobby &amp; Design</span>
+                <h3>Papelaria Personalizada e Estamparia</h3>
+                <p>
+                    Produção artesanal de itens personalizados e recortes de precisão utilizando plotter de corte, explorando combinação de cores, fontes e layout.
+                </p>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Gabriel Rocha Cerejo - IFMS Campus Campo Grande.</p>
+    </footer>
+
+</body>
+</html>
